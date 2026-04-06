@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription - NoAfiche</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="signup-container">
+        <h2>Créer un compte</h2>
+        <form action="/register" method="POST" enctype="multipart/form-data"> <!-- Ajouté pour les fichiers -->
+            <label for="name">Nom :</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email :</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="password">Mot de passe :</label>
+            <input type="password" id="password" name="password" required>
+
+            <label for="password_confirmation">Confirmer mot de passe :</label>
+            <input type="password" id="password_confirmation" name="password_confirmation" required>
+
+            <label for="id_card">Numéro de carte d'identité nationale :</label>
+            <input type="text" id="id_card" name="id_card" placeholder="Ex: 123456789012" required>
+            <small>Requis pour vérification d'identité et prévention des fraudes.</small>
+
+            <label for="id_front">Photo recto de la carte d'identité :</label>
+            <input type="file" id="id_front" name="id_front" accept="image/*" required>
+
+            <label for="id_back">Photo verso de la carte d'identité :</label>
+            <input type="file" id="id_back" name="id_back" accept="image/*" required>
+
+            <label for="selfie">Selfie de vérification :</label>
+            <input type="file" id="selfie" name="selfie" accept="image/*" required>
+
+            <button type="submit">S'inscrire</button>
+        </form>
+        <p><a href="login.html">Déjà un compte ? Se connecter</a></p>
+    </div>
+</body>
+</html>

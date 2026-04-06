@@ -1,0 +1,268 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #ffffff;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* NAVBAR */
+.navbar { 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+    background: linear-gradient(135deg, #27ae60, #2ecc71);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    color: white;
+}
+
+.logo {
+    color: #ecf0f1;
+    font-weight: bold;
+    font-size: 24px;
+    letter-spacing: 1px;
+}
+
+.icons span {
+    margin-left: 20px;
+    cursor: pointer;
+    font-size: 24px;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.icons span:hover {
+    color: #27ae60;
+    transform: scale(1.1);
+}
+
+/* search box */
+.search-box {
+    display: none;
+    padding: 15px 30px;
+    background-color: #ecf0f1;
+    border-top: 1px solid #bdc3c7;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #bdc3c7;
+    border-radius: 6px;
+    outline: none;
+    font-size: 16px;
+}
+
+.user-menu {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0.9);
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    display: none;
+    width: 250px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    border: 1px solid #e1e8ed;
+    transition: opacity 0.4s ease, transform 0.4s ease;
+    opacity: 0;
+    z-index: 1000;
+}
+
+.user-menu.show {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+}
+
+.user-menu p {
+    margin: 15px 0;
+    cursor: pointer;
+    text-align: center;
+    font-size: 18px;
+    color: #2c3e50;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.user-menu p:hover {
+    color: #27ae60;
+    transform: translateY(-2px);
+}
+
+.modal-backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.4);
+    display: none;
+    z-index: 999;
+}
+
+.login-container, .signup-container {
+    max-width: 450px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    border: 1px solid #e1e8ed;
+}
+
+.login-container h2, .signup-container h2 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+.login-container form, .signup-container form {
+    display: flex;
+    flex-direction: column;
+}
+
+.login-container label, .signup-container label {
+    margin-top: 15px;
+    font-weight: 600;
+    color: #34495e;
+}
+
+.login-container input, .signup-container input {
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #bdc3c7;
+    border-radius: 6px;
+    background-color: #f9f9f9;
+    color: #333;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+
+.login-container input:focus, .signup-container input:focus {
+    border-color: #27ae60;
+    outline: none;
+    box-shadow: 0 0 5px rgba(39, 174, 96, 0.5);
+}
+
+.signup-container input[type="file"] {
+    padding: 8px;
+    background-color: #ecf0f1;
+}
+
+.signup-container small {
+    display: block;
+    margin-top: 5px;
+    font-size: 12px;
+    color: #7f8c8d;
+}
+
+.login-container button, .signup-container button {
+    margin-top: 25px;
+    padding: 14px;
+    background: linear-gradient(135deg, #27ae60, #2ecc71);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 600;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.login-container button:hover, .signup-container button:hover {
+    background: linear-gradient(135deg, #2ecc71, #27ae60);
+    transform: translateY(-2px);
+}
+
+.login-container p, .signup-container p {
+    text-align: center;
+    margin-top: 20px;
+    color: #7f8c8d;
+}
+
+.login-container a, .signup-container a {
+    color: #27ae60;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.login-container a:hover, .signup-container a:hover {
+    color: #2ecc71;
+    text-decoration: underline;
+}
+
+.annonces-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.annonce-card {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #e1e8ed;
+}
+
+.annonce-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.annonce-card h3 {
+    margin: 0 0 15px 0;
+    color: #2c3e50;
+    font-size: 20px;
+}
+
+.annonce-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.lieu {
+    color: #7f8c8d;
+    margin-bottom: 10px;
+}
+
+.description {
+    color: #34495e;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.prix {
+    color: #27ae60;
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.annonce-card button {
+    margin-top: 15px;
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #27ae60, #2ecc71);
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.annonce-card button:hover {
+    background: linear-gradient(135deg, #2ecc71, #27ae60);
+    transform: translateY(-2px);
+}

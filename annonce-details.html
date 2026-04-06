@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Détails de l'annonce - NoAfiche</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <header>
+            <div class="logo">NoAfiche</div>
+            <div class="icons">
+                <span id="searchIcon">🔍</span>
+                <span id="userIcon">👤</span>
+            </div>
+
+            <div class="user-menu" id="userMenu">
+                <p>Se connecter</p>
+                <p>Créer un compte</p>
+            </div>
+
+            <div class="modal-backdrop" id="modalBackdrop"></div>
+        </header>
+
+        <!--barre de recherche (cachée au debut)-->
+        <div class="search-box" id="searchbox">
+            <input type="text" placeholder="rechercher un terrain ou une maison">
+        </div>
+    </nav>
+
+    <!-- DÉTAILS ANNONCE -->
+    <section class="annonce-details">
+        <div class="details-container">
+            <img src="https://via.placeholder.com/600x400?text=Image+détaillée" alt="Image détaillée de l'annonce" class="details-image">
+            <div class="details-info">
+                <h1>Titre de l'annonce</h1>
+                <p class="details-lieu">Localisation : ---</p>
+                <p class="details-description">Description détaillée : ---</p>
+                <p class="details-prix">Prix : ---</p>
+                <button class="contact-btn">Contacter le propriétaire</button>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

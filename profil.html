@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tableau de bord - NoAfiche</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <header>
+            <div class="logo">NoAfiche</div>
+            <div class="icons">
+                <span id="searchIcon">🔍</span>
+                <span id="userIcon">👤</span>
+            </div>
+
+            <div class="user-menu" id="userMenu">
+                <p>Se connecter</p>
+                <p>Créer un compte</p>
+            </div>
+
+            <div class="modal-backdrop" id="modalBackdrop"></div>
+        </header>
+
+        <div class="search-box" id="searchbox">
+            <input type="text" placeholder="rechercher un terrain ou une maison">
+        </div>
+    </nav>
+
+    <section class="profil-section">
+        <div class="profil-container">
+            <h1>Tableau de bord propriétaire</h1>
+
+            <div class="profil-info">
+                <h2>Informations du compte</h2>
+                <p><strong>Nom :</strong> ---</p>
+                <p><strong>Email :</strong> ---</p>
+                <p><strong>Téléphone :</strong> ---</p>
+            </div>
+
+            <div class="profile-actions">
+                <button class="add-btn">➕ Ajouter une annonce</button>
+                <button class="logout-btn">Déconnexion</button>
+            </div>
+
+            <div class="mes-annonces">
+                <h2>Mes annonces</h2>
+                <p>Aucune annonce pour le moment.</p>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
